@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/astlanox/openconnector-mcp-clients/main/edgeever-client.json",
+  "client_name": "OpenConnector (Hermes)",
+  "client_uri": "https://mcp.astlath.com",
+  "redirect_uris": ["https://mcp.astlath.com/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
